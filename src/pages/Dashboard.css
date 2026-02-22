@@ -1,0 +1,47 @@
+.dashboard {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.page-header {
+    margin-bottom: 4px;
+}
+
+.page-subtitle {
+    color: #94a3b8;
+    font-size: 14px;
+    margin-top: 4px;
+}
+
+.stats-row {
+    margin-bottom: 0;
+}
+
+.stat-card {
+    border-radius: 12px !important;
+    padding: 4px;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.stat-icon {
+    font-size: 22px;
+    margin-bottom: 12px;
+    opacity: 0.8;
+}
+
+.stat-growth {
+    margin-top: 8px;
+}
+
+.activity-card {
+    border-radius: 12px !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}

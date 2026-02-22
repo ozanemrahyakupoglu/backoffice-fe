@@ -1,0 +1,46 @@
+.users-page {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.users-page .page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.page-subtitle {
+    color: #94a3b8;
+    font-size: 14px;
+    margin-top: 4px;
+}
+
+.add-btn {
+    background: linear-gradient(135deg, #4f46e5, #6366f1) !important;
+    border: none !important;
+    border-radius: 10px !important;
+    font-weight: 500;
+    height: 42px !important;
+    box-shadow: 0 4px 12px rgba(79, 70, 229, 0.3) !important;
+}
+
+.add-btn:hover {
+    box-shadow: 0 6px 20px rgba(79, 70, 229, 0.4) !important;
+    transform: translateY(-1px);
+}
+
+.table-card {
+    border-radius: 12px !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.table-toolbar {
+    margin-bottom: 16px;
+}
+
+.search-input {
+    max-width: 320px;
+    border-radius: 8px !important;
+    height: 40px;
+}

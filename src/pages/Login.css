@@ -1,0 +1,210 @@
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #0f172a;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Animated background shapes */
+.login-bg {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+}
+
+.login-bg-shape {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.5;
+    animation: float 8s ease-in-out infinite;
+}
+
+.shape-1 {
+    width: 500px;
+    height: 500px;
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    top: -10%;
+    right: -5%;
+    animation-delay: 0s;
+}
+
+.shape-2 {
+    width: 400px;
+    height: 400px;
+    background: linear-gradient(135deg, #06b6d4, #3b82f6);
+    bottom: -10%;
+    left: -5%;
+    animation-delay: -3s;
+}
+
+.shape-3 {
+    width: 300px;
+    height: 300px;
+    background: linear-gradient(135deg, #8b5cf6, #ec4899);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    animation-delay: -5s;
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0) scale(1);
+    }
+
+    50% {
+        transform: translateY(-30px) scale(1.05);
+    }
+}
+
+/* Login card */
+.login-card {
+    position: relative;
+    z-index: 10;
+    width: 100%;
+    max-width: 420px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 36px;
+}
+
+.login-logo {
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    color: #fff;
+    font-size: 24px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 16px;
+    box-shadow: 0 8px 24px rgba(79, 70, 229, 0.4);
+}
+
+.login-title {
+    color: #f1f5f9 !important;
+    margin-bottom: 4px !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.5px;
+}
+
+.login-subtitle {
+    color: #94a3b8 !important;
+    font-size: 14px;
+}
+
+/* Form */
+.login-form .form-label {
+    color: #cbd5e1;
+    font-weight: 500;
+    font-size: 13px;
+}
+
+.login-input {
+    background: rgba(255, 255, 255, 0.06) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 10px !important;
+    color: #f1f5f9 !important;
+    height: 48px !important;
+    transition: all 0.2s ease;
+}
+
+.login-input:hover {
+    border-color: rgba(79, 70, 229, 0.4) !important;
+    background: rgba(255, 255, 255, 0.08) !important;
+}
+
+.login-input:focus,
+.login-input.ant-input-affix-wrapper-focused {
+    border-color: #4f46e5 !important;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15) !important;
+    background: rgba(255, 255, 255, 0.08) !important;
+}
+
+.login-input input {
+    background: transparent !important;
+    color: #f1f5f9 !important;
+}
+
+.login-input input::placeholder {
+    color: #64748b !important;
+}
+
+.input-icon {
+    color: #64748b !important;
+    margin-right: 4px;
+}
+
+/* Password input eye icon */
+.login-input .ant-input-suffix {
+    color: #64748b;
+}
+
+.login-input .ant-input-suffix .anticon {
+    color: #64748b !important;
+}
+
+.login-input .ant-input-suffix .anticon:hover {
+    color: #94a3b8 !important;
+}
+
+/* Ant Design form labels override */
+.login-form .ant-form-item-label>label {
+    color: #cbd5e1 !important;
+}
+
+.login-form .ant-form-item-explain-error {
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+/* Login button */
+.login-btn {
+    height: 48px !important;
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+    font-size: 15px !important;
+    background: linear-gradient(135deg, #4f46e5, #7c3aed) !important;
+    border: none !important;
+    box-shadow: 0 8px 24px rgba(79, 70, 229, 0.35) !important;
+    transition: all 0.3s ease !important;
+}
+
+.login-btn:hover {
+    box-shadow: 0 12px 32px rgba(79, 70, 229, 0.5) !important;
+    transform: translateY(-1px);
+}
+
+.login-btn:active {
+    transform: translateY(0);
+}
+
+.login-footer {
+    text-align: center;
+    padding-top: 8px;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .login-card {
+        margin: 16px;
+        padding: 32px 24px;
+    }
+}
